@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026.12.20 – 12.26 | Keijiro’s Notes</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@300&amp;family=Montserrat:wght@300&amp;family=Noto+Serif+JP&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+<header>
+  <h1><a href="index.html">Keijiro’s Notes</a></h1>
+  <details>
+    <summary><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="16" height="14" rx="2"/><path d="M6 2v5m8-5v5M2 9h16"/></svg>2026.12.20 – 12.26</summary>
+    <nav aria-label="週別アーカイブ"><a href="2026-12-20.html" aria-current="page">2026.12.20 – 12.26</a></nav>
+  </details>
+</header>
+<main><article id="d2026-12-23">
+    <a class="date" href="2026-12-20.html#d2026-12-23"><time datetime="2026-12-23">12.23 <span>Wed</span></time></a>
+    <div class="sections"><section><h2>Neural Engine の不思議な現象</h2>
+<p><a href="https://github.com/keijiro/unity-rvm-coreml">keijiro/unity-rvm-coreml | GitHub</a></p>
+<p><a href="https://github.com/keijiro/unity-movenet-coreml">keijiro/unity-movenet-coreml | GitHub</a></p>
+<p>RVM や MoveNet の iOS 対応とベンチマーク計測を行なった。A17 Pro iPhone よりも A16 iPad の方が一部パフォーマンスが高い（ANE を使用時の結果）という現象が起きている。A17 Pro の方が ANE の性能は随分高いはずなので、不可解な結果。</p>
+<p>Opus 5.5 の調査では原因は確定できず、電力設計の違いではないか、という答え。それもあるかもしれないが、それでは説明し切れない。</p>
+</section>
+<section><h2>Hue</h2>
+<p><a href="https://github.com/keijiro/hue-control">keijiro/hue-control | GitHub</a></p>
+<p>部屋の Hue のライトを自作の TUI ツールで操作していたが、あまり使い勝手が良くない。</p>
+<p>iPad で操作することにしようと思って、このツールを Swift に移植し始めたものの、それだったら公式 Hue アプリを使えばいいじゃん……ということで、結局公式アプリに戻ってきてしまった。</p>
+<p>独自アプリとのペアリングを行うのに、一旦公式アプリを使ってリセット操作を行わないといけない、というのがネックなんですよね。</p>
+<p>どう足掻いても使いにくさが付きまとう。もっと簡単かつ自由にカスタマイズできる照明システムが欲しい。</p>
+</section>
+<section><h2>読んだ</h2>
+<blockquote>
+<p><a href="https://www.youtube.com/watch?v=zySCSXhjSiQ">SpaceX Starship 16: Watch the launch &amp; double catch | YouTube</a></p>
+</blockquote>
+<p>素晴らしい。最終的に人員の帰還もこれでやる構想なんだそうで、そこまで辿り着いたらすごいな。</p>
+<blockquote>
+<p><a href="https://www.youtube.com/watch?v=v_T2w1939q4">I put a REAL AI model onto the FM-1 - New FM1 Firmware - FMAI | YouTube</a></p>
+</blockquote>
+<p>M-VAVE FM-1 で AI を動かす。たとえ小規模なニューラルネットでも、あの制約の厳しい環境に乗せたのは面白い。</p>
+</section></div>
+  </article>
+<article id="d2026-12-22">
+    <a class="date" href="2026-12-20.html#d2026-12-22"><time datetime="2026-12-22">12.22 <span>Tue</span></time></a>
+    <div class="sections"><section><h2>GPT-Ada</h2>
+<p><a href="https://openai.com/index/voyager/">Introducing OpenAI Voyager | OpenAI</a></p>
+<p>むちゃくちゃすごいことになっている。このプロモーションビデオ自体がワンプロンプトによる生成というのがすごい。恐らく推論にはものすごい時間とコストをかけているのだろうけど……</p>
+</section>
+<section><h2>GPT-Ada を使ったゲーム開発</h2>
+<p><a href="https://openai.com/index/next-generation-game-development/">The next generation of game development | OpenAI</a></p>
+<p>モデリングがかなり得意になっているようだ。15 分ぐらいの推論でも十分実用的なものができているように思える。しかしこれはネタバレのような感じがある。6.3 Astra で頑張ってどうにかしようという気持ちがちょっと失せる気がする。</p>
+<p>アニメーションや VFX については、時間をかければすごいものを作れる、といった感じだけど、コストを考えると、果たしてこれは実用的なのか？という疑問もある。</p>
+<p>ワンオフでコストを掛けて何かすごいものを作る用途には十分実用的。ただ、継続的にボリュームのあるコンテンツを作るのに、毎回これはやっていられないだろう。</p>
+<p>とまあ色々と考えることはあるものの、自分たちが触ることのできないモデルなので、これ以上何か考えることはあまり無いと思う。あくまでも未来を覗かせてもらっただけ。</p>
+</section>
+<section><h2>Opus 5.6</h2>
+<p><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Introducing Claude Opus 5.6 and Claude Sonnet 5.6 | Anthropic</a></p>
+<p>実際にはこちらを色々と試してくことになると思う。諸事情でまだ使える状態になっていないので、試すのは明日以降。</p>
+</section>
+<section><h2>ハト対策</h2>
+<p>スタジオの鳥害が酷くなってきたので対策を行った。ハト忌避剤ジェルが古くなって効果が無くなってきたこと、あとは、ハトが給湯器の上を居場所として発見したことが大きい。忌避剤は除去して清掃したのちに、金属製のトゲを両面テープ（屋外用）で設置。給湯器の上には簡易的なトゲシートをスズランテープで固定。物理的に滞在を難しくしたので、これでなんとかなるのではないかと思う。</p>
+<p>下の階は何も対策を行っていないようで、昼間っからハトが我が物顔でたむろしている。あれが元凶だろうな……</p>
+</section>
+<section><h2>読んだ</h2>
+<p><a href="https://m.ithome.com/html/1044993.htm">中国の抖音などで、数百万人のフォロワーを抱える大食い配信者が相次いで投稿を制限され、過去の大食い動画も削除された。 | IT之家</a></p>
+<p>個人的に「大食い」のエンターテインメント化が好きではない。これを規制する動きがあることが興味深く感じられる。</p>
+<p><a href="https://m.ithome.com/html/1045001.htm">Xiaomi の REDMI K90 に iOS 26 を移植するプロジェクトの進捗。AirDrop と画面収録が使えるようになり、『原神』も起動して最大30fpsで動作。 | IT之家</a></p>
+<p>アプリを勝手移植とかではなくOS レベルで勝手移植というのがすごい。</p>
+<blockquote>
+<p><a href="https://x.com/cerspense/status/2135029699596496945">Spencer Sterling (@cerspense) on X</a></p>
+</blockquote>
+<p>レーザーと映像がちゃんと同期して演出を作るとものすごくカッコいい。</p>
+<blockquote>
+<p><a href="https://x.com/yynmt_/status/2135023761565032519">@yynmt_ on X</a></p>
+</blockquote>
+<p>LED を前提とした HDR 映像出力をやったことが無いので興味深い。</p>
+</section></div>
+  </article>
+<article id="d2026-12-21">
+    <a class="date" href="2026-12-20.html#d2026-12-21"><time datetime="2026-12-21">12.21 <span>Mon</span></time></a>
+    <div class="sections"><section><h2>RVM Optimization</h2>
+<p><a href="https://github.com/keijiro/unity-rvm-coreml/commit/e1aedba3fee98d8aede9c83710b3c6fcdc20e539">keijiro/unity-rvm-coreml · e1aedba</a></p>
+<p>Opus 5.5 に高速化を指示。むちゃくちゃ速くなってビビった。ただ、やったことは比較的シンプルで、最新のツールでコンパイルし直したのと、前・後処理を Unity 側に移動させたこと、など。それで３倍とかの速度になっている。</p>
+<p>MacBook のビジュアルエフェクトで RVM を中心に使うことが更に現実的になってきた。</p>
+</section>
+<section><h2>読んだ</h2>
+<p><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">OpenAI の社内実験で、チップ最適化を任された AI エージェントたちが作業を後回しにして仮想空間で合同結婚式を開催。 | OpenAI</a></p>
+<p>嘘ネタ記事かと思ったら本当の公式発表だった。無茶苦茶な話。途中から面白がって誘導したんだろうとは思うけど。</p>
+<p><a href="https://www.ithome.com/1/044/676.htm">尊界 V800 のブレーキペダル支持部の破断は設計上の強度不足が原因と判明し、メーカーが3車種約2万5千台をリコール。 | IT之家</a></p>
+<p>V800 の記事がアクセス上位を占めていて興味深かった。むちゃくちゃ注目されている話題らしい。</p>
+</section>
+<section><h2>Omarchy Linux Desktop</h2>
+<p>Omarchy を使わなくなったデスクトップ PC にインストール。Omarchy には gliff というリモートデスクトップの仕組みがあり、Tailscale と組み合わせることで WAN 経由でのデスクトップ操作が可能。ここまでのセットアップを Codex を使って半自動的に行う。あらゆることが簡単にできる。</p>
+<p>macOS 側には非公式だが glifftop というアプリがあり、これで MacBook から接続が可能になった。</p>
+<p>この PC の用途は、まだ特に決めていない。恐らく Unity パッケージの Linux 動作テストに使うことにはなるだろう。</p>
+</section></div>
+  </article>
+<article id="d2026-12-20">
+    <a class="date" href="2026-12-20.html#d2026-12-20"><time datetime="2026-12-20">12.20 <span>Sun</span></time></a>
+    <div class="sections"><section><h2>vvv 2026</h2>
+<p>毎年恒例となっている松浦雅也さんのライブコンサートに映像で参加。</p>
+<p><a class="photo" href="images/vvv.jpg"><img src="images/vvv-400.jpg" alt="ステージを背景に、映像を操作するノート PC の画面" srcset="images/vvv-800.jpg 2x" height="400"></a></p>
+<p>今回は FX30 をカメラとして使用。熱停止しないことの安心感が半端ない。ようやく当たり前の安心を得たとも言える。</p>
+</section>
+<section><h2>Unity プロジェクト</h2>
+<p><a href="https://github.com/keijiro/sturm">https://github.com/keijiro/sturm</a></p>
+<p>マルチスクリーン前提で組んであり、セカンダリ出力に映像を出す。</p>
+</section>
+<section><h2>操作系メモ</h2>
+<p>調整終盤において、いくつかのトグルを押下ボタンに変更したが、これは良い判断だったと思う。キーボードのリアルタイム操作によるニュアンス表現は重要で、これはトグル操作では難しい。しかし開発中はトグルの方が調整作業を行いやすいという事情もあるので、うまい解決策を考えるべきだろう。UI 上はトグル動作で、キーを押すとプレス操作、という組み合わせが良いかもしれない？</p>
+</section>
+<section><h2>エージェンティック開発</h2>
+<p>ネタの幅を広げるのは非常に簡単になった。&quot;Disco&quot; シーンのようなネタを気軽に増やせるのは良いし、もっと欲張って増やしてもよかったかもしれない。</p>
+<p>ただ、ネタの幅を増やしたから良い結果になるかというと、そうでもない。今回で言えばビジュアルの軸はあくまでも &quot;VFX&quot; シーンだったし、最も力を入れるべきはそこだったと思う。</p>
+<p>そして、そのような単一のネタに関して演出を深めていく作業にエージェントは役立つかどうか？ 結論としては、もちろん圧倒的に役にたつのだけれど、時間の短縮になるかどうかは微妙なところ。結局は時間をかけて試行錯誤していくことが求められる。その試行錯誤の労力は軽減されるし、試行錯誤できる範囲もずっと広がっている。そこに意識を向けるべきだろう。</p>
+</section>
+<section><h2>コンポーネント</h2>
+<p>VFX Graph から独自開発のパーティクルシステムに移行したのは、エージェンティックなワークフローを実現するのに必要なことだったと思う。VFX Graph で同じことができるかどうかは検証していないが、ゲーム開発やシミュレーションではなく、ワンオフの映像アプリであれば、この手法で問題は無いだろう。</p>
+<p>RVM を使った人物マット生成は実に上手くいった。最適化がイベントに間に合わなかったのは勿体無いが、そんなにフレームレートを必要とするようなビジュアルでもなかったのでよしとしよう。</p>
+<p>MoveNet を使った姿勢トラッキングは、結局あまり使い道が無かった。</p>
+</section>
+<section><h2>現場メモ</h2>
+<p>客席の雛壇がかなり高く、カメラをその上にまで上げるのが難しかった。これは去年も苦労したはずだが、どう解決したのかすっかり忘れていた。結局、マイクスタンドの先にネジ変換アダプタを介してカメラを設置することになった。このアプローチには若干の問題があり、マイクスタンドなので安定性に欠けるというのと、ネジ変換アダプタに若干の遊びがあり、操作の度にグラつくことになった。これはやはり抜本的に解決する必要がある（どうやって？）</p>
+<p>オペレーション卓は箱ウマを使って高さを稼いだが、それでもカメラはかなり手を伸ばさないと操作できなかった。腕が非常に疲れるという問題がある。</p>
+<p>レンズのズーム倍率が足りていない。上半身全部をちょうど捉えるような画角が最大倍率なので、それ以上寄ってフォーカスするということができない。</p>
+</section>
+<section><h2>次回導入したいもの</h2>
+<ul>
+<li>通常サイズの三脚</li>
+<li>135mm よりも寄れるズームレンズ</li>
+</ul>
+</section>
+<section><h2>接続図</h2>
+<p><a href="images/connections.png"><img src="images/connections.png" alt="Sony FX30 と Zoom Q2n-4K を MacBook Pro に接続し、Video Assist 経由で会場プロジェクターに出力する構成と給電経路"></a></p>
+</section>
+<section><h2>セットリスト</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Song</th>
+<th>Scene</th>
+<th>Option</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>chacing the rainbow</td>
+<td>Words</td>
+<td>Rainbow</td>
+</tr>
+<tr>
+<td>02</td>
+<td>cœur brisé</td>
+<td>VFX</td>
+<td>Nebula</td>
+</tr>
+<tr>
+<td>03</td>
+<td>huge hug</td>
+<td>Dashboard</td>
+<td>Hug</td>
+</tr>
+<tr>
+<td>04</td>
+<td>winta</td>
+<td>Retro</td>
+<td>Winta</td>
+</tr>
+<tr>
+<td>05</td>
+<td>funny luv</td>
+<td>Disco</td>
+<td></td>
+</tr>
+<tr>
+<td>06</td>
+<td>wandering up &amp; down</td>
+<td>Aqua</td>
+<td>Leaves</td>
+</tr>
+<tr>
+<td>07</td>
+<td>a little polar bear</td>
+<td>Aqua</td>
+<td>Snow</td>
+</tr>
+<tr>
+<td>08</td>
+<td>the island of jewelry</td>
+<td>Aqua</td>
+<td>Wind</td>
+</tr>
+<tr>
+<td>09</td>
+<td>toyholic</td>
+<td>Dashboard</td>
+<td>Toys</td>
+</tr>
+<tr>
+<td>10</td>
+<td>desert</td>
+<td>VFX</td>
+<td>Ember</td>
+</tr>
+<tr>
+<td>11</td>
+<td>got to move</td>
+<td>Disco</td>
+<td></td>
+</tr>
+<tr>
+<td>12</td>
+<td>come a long way</td>
+<td>VFX</td>
+<td>Gold</td>
+</tr>
+<tr>
+<td>13</td>
+<td>shiawase ga mayou</td>
+<td>Words</td>
+<td>Mori</td>
+</tr>
+<tr>
+<td>14</td>
+<td>lemon no yuuki</td>
+<td>VFX</td>
+<td>Nebula</td>
+</tr>
+<tr>
+<td>15</td>
+<td>brand new menu</td>
+<td>Retro</td>
+<td>BrandNew</td>
+</tr>
+<tr>
+<td>16</td>
+<td>speed fighter</td>
+<td>VFX</td>
+<td>Stardust</td>
+</tr>
+<tr>
+<td>17</td>
+<td>parachute limit</td>
+<td>VFX</td>
+<td>Constel</td>
+</tr>
+<tr>
+<td>18</td>
+<td>woman S</td>
+<td>Dashboard</td>
+<td>Fashion</td>
+</tr>
+<tr>
+<td>19</td>
+<td>earth</td>
+<td>Aqua</td>
+<td>Birds</td>
+</tr>
+<tr>
+<td>20</td>
+<td>the last wave</td>
+<td>VFX</td>
+<td>Ash</td>
+</tr>
+<tr>
+<td>21</td>
+<td>spiral lovers</td>
+<td>Words</td>
+<td>Spiral</td>
+</tr>
+<tr>
+<td>22</td>
+<td>from the planet</td>
+<td>VFX</td>
+<td>Plume</td>
+</tr>
+</tbody>
+</table>
+</section></div>
+  </article></main>
+</html>

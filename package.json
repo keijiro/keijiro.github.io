@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "markdown-it": "^15.2.0"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
