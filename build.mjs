@@ -47,13 +47,15 @@ for (const file of readdirSync('posts').sort().reverse()) {
     sections.at(-1).push(token)
   }
   const html = sections.map(tokens => {
-    const body = md.renderer.render(tokens, md.options, {})
-    return `<section>${body}</section>`
+    const split = tokens.findIndex(t => t.level === 0 && t.type === 'heading_close' && t.tag === 'h2') + 1
+    const heading = md.renderer.render(tokens.slice(0, split), md.options, {})
+    const body = md.renderer.render(tokens.slice(split), md.options, {})
+    return `<section>${heading}<div class="body">${body}</div></section>`
   }).join('\n')
   if (!weeks.has(week)) weeks.set(week, [])
   weeks.get(week).push(`<article id="d${day}">
     <a class="date" href="${week}.html#d${day}"><time datetime="${day}">${day.slice(5).replace('-', '.')} <span>${label}</span></time></a>
-    <div class="sections">${html}</div>
+    ${html}
   </article>`)
 }
 
