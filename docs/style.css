@@ -2,9 +2,9 @@
   color-scheme:dark;
   --blue:#97baff;
   --line:#2d2d2d;
-  background:#121212;
-  color:#e1e1df;
-  font:16px/2 "Noto Serif JP",Georgia,"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif CJK JP",serif;
+  background:#161616;
+  color:#dddddb;
+  font:16px/2.1 "Noto Serif JP",Georgia,"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif CJK JP",serif;
 }
 body { margin:auto; width:min(89%,1100px) }
 a { color:var(--blue); text-decoration:none }
