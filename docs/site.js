@@ -56,6 +56,12 @@ for (const quote of document.querySelectorAll('.body > blockquote')) {
   quote.classList.add('twitter-tweet')
   quote.dataset.theme = 'light'
   quote.dataset.dnt = 'true'
+  if (link.title === 'small') {
+    quote.dataset.width = '350'
+    quote.dataset.cards = 'hidden'
+    quote.dataset.conversation = 'none'
+    link.removeAttribute('title')
+  }
 }
 if (document.querySelector('.twitter-tweet')) {
   const script = document.createElement('script')
