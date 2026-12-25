@@ -9,11 +9,11 @@
 body { margin:auto; width:min(89%,1100px) }
 a { color:var(--blue); text-decoration:none }
 a:hover { color:#12386e }
-header { padding:54px 0 42px }
+header { display:flex; flex-direction:column; align-items:flex-start; gap:18px; padding:54px 0 42px; line-height:1.5 }
 h1,h2,h3,h4,h5,h6,header details,a,table { font-family:Montserrat,"M PLUS 2",sans-serif; font-weight:300 }
 h1,h2,.date { font-size:26px }
 h1,h2 { line-height:1.2 }
-h1 { margin:0 0 18px; letter-spacing:-.04em }
+h1 { margin:0; letter-spacing:-.04em }
 h1 a,.date,nav a { color:inherit }
 details,.date { line-height:1.5; letter-spacing:.04em; color:var(--blue) }
 details { width:max-content; position:relative }

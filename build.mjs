@@ -73,6 +73,7 @@ for (const week of dates) {
 <script defer src="site.js"></script>
 <header>
   <h1><a href="index.html">Keijiro’s Notes</a></h1>
+  <a href="2026-12-20.html#d2026-12-24">このサイトについて</a>
   <details>
     <summary><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="16" height="14" rx="2"/><path d="M6 2v5m8-5v5M2 9h16"/></svg>${range(week)}</summary>
     <nav aria-label="週別アーカイブ">${dates.map(d => `<a href="${d}.html"${d === week ? ' aria-current="page"' : ''}>${range(d)}</a>`).join('')}</nav>
