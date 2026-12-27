@@ -32,10 +32,20 @@ fitHeadings()
 window.addEventListener('resize', fitHeadings)
 document.fonts.addEventListener('loadingdone', fitHeadings)
 
-// Keep the original link available until X renders the post.
+// Embed standalone links in blockquotes.
 for (const quote of document.querySelectorAll('.body > blockquote')) {
   const link = quote.querySelector(':scope > p:only-child > a:only-child')
   if (!link || quote.textContent.trim() !== link.textContent) continue
+  if (/\.mp3$/i.test(link.pathname)) {
+    const player = document.createElement('audio')
+    player.controls = true
+    player.preload = 'metadata'
+    player.setAttribute('aria-label', link.textContent)
+    player.addEventListener('error', () => player.replaceWith(link.parentElement), { once: true })
+    player.src = link.href
+    quote.replaceWith(player)
+    continue
+  }
   const video = link.href.match(/^https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})$/)
   if (video) {
     // YouTube needs an HTTP referrer, which file previews cannot provide.

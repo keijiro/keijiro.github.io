@@ -58,7 +58,10 @@ pre { overflow:auto; padding:1em; background:#eee }
 img { max-width:100%; height:auto; display:block }
 .photo { display:block; width:fit-content; max-width:100%; margin:22px 0 }
 .photo img { max-height:400px; border-radius:5px }
-.youtube { display:block; width:100%; aspect-ratio:16/9; border:0; margin:1em 0 }
+a[href="images/opus-mix-analysis.png"] { display:block; padding:12px 12px 16px }
+a[href="images/opus-mix-analysis.png"] img { border-radius:10px; box-shadow:0 4px 8px #0003, 0 1px 2px #0002 }
+audio,.youtube { display:block; width:100%; margin:1em 0 }
+.youtube { aspect-ratio:16/9; border:0 }
 .twitter-tweet-rendered iframe { color-scheme:normal; border-radius:12px }
 @media(max-width:720px) {
   header { padding:34px 0 28px }
@@ -67,5 +70,5 @@ img { max-width:100%; height:auto; display:block }
   section + section { margin-top:48px }
   .date { margin-bottom:12px }
   h1,h2,.date { font-size:22px }
-  h2 { margin-bottom:.6em; text-align:left; transform-origin:left }
+  h2 { margin-bottom:.6em; justify-self:start; text-align:left; transform-origin:left }
 }
