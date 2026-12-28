@@ -2,7 +2,7 @@
 <html lang="ja">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2026.12.21 – 12.27 | Keijiro’s Notes</title>
+<title>2026.12.22 – 12.28 | Keijiro’s Notes</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@300&amp;family=Montserrat:wght@300&amp;family=Noto+Serif+JP&amp;display=swap">
 <link rel="stylesheet" href="style.css">
@@ -11,11 +11,54 @@
   <h1><a href="index.html">Keijiro’s Notes</a></h1>
   <a href="2026-12-20.html#d2026-12-24">このサイトについて</a>
   <details>
-    <summary><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="16" height="14" rx="2"/><path d="M6 2v5m8-5v5M2 9h16"/></svg>2026.12.21 – 12.27</summary>
+    <summary><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="16" height="14" rx="2"/><path d="M6 2v5m8-5v5M2 9h16"/></svg>2026.12.22 – 12.28</summary>
     <nav aria-label="週別アーカイブ"><a href="2026-12-27.html">2026.12.27 – 2027.01.02</a><a href="2026-12-20.html">2026.12.20 – 12.26</a></nav>
   </details>
 </header>
-<main><article id="d2026-12-27">
+<main><article id="d2026-12-28">
+    <a class="date" href="2026-12-27.html#d2026-12-28"><time datetime="2026-12-28">12.28 <span>Mon</span></time></a>
+    <section><h2>習作：「息のゆくえ」</h2>
+<div class="body"><blockquote>
+<p><a href="https://www.youtube.com/watch?v=niFD-90CbEA">息のゆくえ — Where the Breath Goes | YouTube</a></p>
+</blockquote>
+<p><a href="https://github.com/keijiro/where-the-breath-goes">keijiro/where-the-breath-goes | GitHub</a></p>
+<p>エージェンティックな作曲環境の試みとして Agentic Music Studio というプロジェクトを作成し、これの習作として「息のゆくえ」という曲を制作した。</p>
+<p>この作曲環境は SpessaSynth Core と GeneralUser GS を利用して GS 音源相当の再生環境を用意し、そこに VOICEVOX CORE を使用して歌を乗せる、というもの。</p>
+<p><a href="https://github.com/keijiro/agentic-music-studio">keijiro/agentic-music-studio | GitHub</a></p>
+<p>前の作曲実験では Fluid Synth を使って GM 音源を鳴らしていたが、さすがに「GM 音源くささ」が気になるようになってしまったので（特にドラムキットが気になる）、せめて GS 音源ぐらいは使えるようにしてみよう、とバージョンアップを図った。</p>
+</div></section>
+<section><h2>作曲過程</h2>
+<div class="body"><p>初期プロンプトは次のような内容：</p>
+<blockquote>
+<p>テーマ</p>
+<p>冬の澄み切った空気に感じた、この世界の美しさ。寒さの中で凍えながらも世界との一体感を覚える。</p>
+<p>歌詞の傾向</p>
+<p>３音節、４音節のシンプルな語彙の使用を重視し、少ない音で美しいメロディーを構成することを目指す。音の伸び、響き、エコーなどが効果的に入れられる余地を意識する。</p>
+<p>曲の傾向</p>
+<p>J-POP で使用されるような分かりやすく響くコード進行を使いながら、切なさや寂しさを感じさせるような曲調を目指す。響きの美しさをアレンジでは重視する。ドラムは抑制的ながらも力強さを持たせる。空間系のエフェクトを効果的に用いること。</p>
+</blockquote>
+<p>初めての試みなので、どの程度の入力を行うべきか勝手が分からず、かなり解釈の余地の広い内容になっている。ちょっと漠然とし過ぎかもしれない。</p>
+<p>Claude は「雨晴はう」をボーカルに選択したものの、かなり歌声がヨレてしまって頼りない。やはりプリセットの GM 音源を使うのとは違って、どのような音が鳴っているのか聴覚的な評価を行うことは難しいようだ。</p>
+<p>そこで、初稿が出来上がってからの細かな調整については GPT 6.3 Astra にバトンタッチすることにした。この切り分けはどうやら効果的だったようで、細かな音の調整がスムースに進んでいく。ボーカルの微調整やミックスの調整はそのまま Astra を使って完成させた。</p>
+<p>ボーカルは早々に「四国めたん」に交代。いろいろ試した中ではめたんが最も発声が安定していた。この曲は静かな雰囲気なので、ウィスパーボイス的に囁き声を多用するように指示。するとサンプルループのようなアーティファクトが目立つようになってきたので、それを隠すためにハモりを厚くするなど、調整を重ねていった。</p>
+</div></section>
+<section><h2>映像制作</h2>
+<div class="body"><p>初期の MV では四国めたんのキャラクターを前面に押し出したものを作成した。</p>
+<blockquote>
+<p><a href="https://www.youtube.com/watch?v=AQLbxbwzL_8">息のゆくえ — Where the Breath Goes （四国めたん版 MV） | YouTube</a></p>
+</blockquote>
+<p>ただし、これはうまく雰囲気を表現していないように感じたのと、キャラクターを目立つ形で出すと、その細かな部分の破綻に目が行ってしまい、ブラッシュアップが大変になるというデメリットがあることに気付き、最終的にはキャラクターの登場しないバージョンへと切り替えた。</p>
+<p>これで最低限の品質は担保されるものの、今度は逆に最新モデルの強みを活かせていないような気がする。この手の紙芝居的な MV であれば以前から簡単に作れたからね。次に作る時には、画像生成に頼らないアプローチを模索したい。</p>
+</div></section>
+<section><h2>感想</h2>
+<div class="body"><p>個人的にはボカロを使って曲や動画を作っていた頃のことを思い出して懐かしい気持ちになった。曲調もなんだか懐かしいし。いかにも昔の DTM って感じの曲になったと思う。</p>
+<p>しかし、なぜこのような……言葉を選ばずに言えば「古くさい」曲調になってしまったのか？ 僕は好きだからいいけど、普通の人が聴けば、まあ間違いなく「古くさい」と感じるだろうなと思う。</p>
+<p>使っている音源によって出てしまう古くささというのは存在する。しかし今回の曲は、出音の古くささだけではない、作曲・編曲レベルでの古さが確実に存在している。</p>
+<p>Opus は最近の流行りなどについても知識を持っているはずで、古臭い曲しか作れないというわけではないはずだ。 GM 音源を使う指定などに引っ張られて発想が古くなってしまったのか？ いかにも DTM っぽい条件設定だから DTM っぽい曲になってしまうのか？</p>
+<p>Opus は果たして新しい曲を作れるのか？ もう一度ぐらいチャレンジしてみたい。</p>
+</div></section>
+  </article>
+<article id="d2026-12-27">
     <a class="date" href="2026-12-27.html#d2026-12-27"><time datetime="2026-12-27">12.27 <span>Sun</span></time></a>
     <section><h2>作曲能力の比較</h2>
 <div class="body"><blockquote>
@@ -203,25 +246,6 @@
 <p><a href="https://x.com/yynmt_/status/2135023761565032519">@yynmt_ on X</a></p>
 </blockquote>
 <p>LED を前提とした HDR 映像出力をやったことが無いので興味深い。</p>
-</div></section>
-  </article>
-<article id="d2026-12-21">
-    <a class="date" href="2026-12-20.html#d2026-12-21"><time datetime="2026-12-21">12.21 <span>Mon</span></time></a>
-    <section><h2>RVM Optimization</h2>
-<div class="body"><p><a href="https://github.com/keijiro/unity-rvm-coreml/commit/e1aedba3fee98d8aede9c83710b3c6fcdc20e539">keijiro/unity-rvm-coreml · e1aedba</a></p>
-<p>Opus 5.5 に高速化を指示。むちゃくちゃ速くなってビビった。ただ、やったことは比較的シンプルで、最新のツールでコンパイルし直したのと、前・後処理を Unity 側に移動させたこと、など。それで３倍とかの速度になっている。</p>
-<p>MacBook のビジュアルエフェクトで RVM を中心に使うことが更に現実的になってきた。</p>
-</div></section>
-<section><h2>読んだ</h2>
-<div class="body"><p><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">OpenAI の社内実験で、チップ最適化を任された AI エージェントたちが作業を後回しにして仮想空間で合同結婚式を開催。 | OpenAI</a></p>
-<p>嘘ネタ記事かと思ったら本当の公式発表だった。無茶苦茶な話。途中から面白がって誘導したんだろうとは思うけど。</p>
-<p><a href="https://www.ithome.com/1/044/676.htm">尊界 V800 のブレーキペダル支持部の破断は設計上の強度不足が原因と判明し、メーカーが3車種約2万5千台をリコール。 | IT之家</a></p>
-<p>V800 の記事がアクセス上位を占めていて興味深かった。むちゃくちゃ注目されている話題らしい。</p>
-</div></section>
-<section><h2>Omarchy Linux Desktop</h2>
-<div class="body"><p>Omarchy を使わなくなったデスクトップ PC にインストール。Omarchy には gliff というリモートデスクトップの仕組みがあり、Tailscale と組み合わせることで WAN 経由でのデスクトップ操作が可能。ここまでのセットアップを Codex を使って半自動的に行う。あらゆることが簡単にできる。</p>
-<p>macOS 側には非公式だが glifftop というアプリがあり、これで MacBook から接続が可能になった。</p>
-<p>この PC の用途は、まだ特に決めていない。恐らく Unity パッケージの Linux 動作テストに使うことにはなるだろう。</p>
 </div></section>
   </article></main>
 </html>
