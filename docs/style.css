@@ -10,7 +10,7 @@ body { margin:auto; width:min(89%,1100px) }
 a { color:var(--blue); text-decoration:none }
 a:hover { color:#12386e }
 header { display:flex; flex-direction:column; align-items:flex-start; gap:18px; padding:54px 0 42px; line-height:1.5 }
-h1,h2,h3,h4,h5,h6,header details,a,table { font-family:Montserrat,"M PLUS 2",sans-serif; font-weight:300 }
+h1,h2,h3,h4,h5,h6,header details,a,table,blockquote:where(:not(.twitter-tweet)) { font-family:Montserrat,"M PLUS 2",sans-serif; font-weight:300 }
 h1,h2,.date { font-size:26px }
 h1,h2 { line-height:1.2 }
 h1 { margin:0; letter-spacing:-.04em }
@@ -43,6 +43,14 @@ h2 {
 }
 .body { grid-column:2; display:flow-root }
 p { margin:1em 0 }
+blockquote:where(:not(.twitter-tweet)) {
+  margin:1.4em 0;
+  padding:.9em clamp(1em,3vw,1.6em);
+  border-radius:5px;
+  background:#e3e3e3;
+}
+blockquote:where(:not(.twitter-tweet)) > :first-child { margin-top:0 }
+blockquote:where(:not(.twitter-tweet)) > :last-child { margin-bottom:0 }
 ul { padding-inline-start:1.25em }
 ul > li::marker { content:"- " }
 table { width:100%; border-collapse:collapse; font-size:.875rem; line-height:1.5; font-variant-numeric:tabular-nums; overflow-wrap:break-word }
