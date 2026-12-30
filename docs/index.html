@@ -2,7 +2,7 @@
 <html lang="ja">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2026.12.23 – 12.29 | Keijiro’s Notes</title>
+<title>2026.12.24 – 12.30 | Keijiro’s Notes</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@300&amp;family=Montserrat:wght@300&amp;family=Noto+Serif+JP&amp;display=swap">
 <link rel="stylesheet" href="style.css">
@@ -11,11 +11,47 @@
   <h1><a href="index.html">Keijiro’s Notes</a></h1>
   <a href="2026-12-20.html#d2026-12-24">このサイトについて</a>
   <details>
-    <summary><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="16" height="14" rx="2"/><path d="M6 2v5m8-5v5M2 9h16"/></svg>2026.12.23 – 12.29</summary>
+    <summary><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="16" height="14" rx="2"/><path d="M6 2v5m8-5v5M2 9h16"/></svg>2026.12.24 – 12.30</summary>
     <nav aria-label="週別アーカイブ"><a href="2026-12-27.html">2026.12.27 – 2027.01.02</a><a href="2026-12-20.html">2026.12.20 – 12.26</a></nav>
   </details>
 </header>
-<main><article id="d2026-12-29">
+<main><article id="d2026-12-30">
+    <a class="date" href="2026-12-27.html#d2026-12-30"><time datetime="2026-12-30">12.30 <span>Wed</span></time></a>
+    <section><h2>手ばなしブルーム</h2>
+<div class="body"><blockquote>
+<p><a href="https://www.youtube.com/watch?v=jIcEqTLAcaY">手ばなしブルーム（VOICEVOX:春日部つむぎ、VOICEVOX:四国めたん、VOICEVOX:雨晴はう、VOICEVOX:九州そら） | YouTube</a></p>
+</blockquote>
+<p><a href="https://github.com/keijiro/tebanashi-bloom">keijiro/tebanashi-bloom | GitHub</a></p>
+<p>エージェンティックな楽曲制作の試みの続き。ようやく納得できるレベルのものが作れるようになってきました。</p>
+<p>制作手法と過程については GitHub 側に詳細を記してあるので、それら以外の個人的な感想などを記します。</p>
+</div></section>
+<section><h2>古臭さの脱却</h2>
+<div class="body"><p>前回まで Opus の作る曲はとにかく古臭いと繰り返していましたが、今回はそれを脱却できた気がします。決して流行りのジャンルの曲でも音作りでもないけれど、特に古臭さを感じさせるような要素を混入させずに済ませることができたのではないかと。</p>
+<p>特に何かすごい対策を行なったわけではありません。核心となるのは次の部分：</p>
+<blockquote>
+<p>作風としては、ピチカート・ファイブに代表されるような渋谷系サウンドの可愛さに、ファンク・エレクトロやフィーチャーベースのクールなエッセンスを盛り込んだもの、としてください。</p>
+</blockquote>
+<p>どうしても古くなってしまうのであれば、古い中でも古臭さを感じさせにくいジャンルに寄せればマシになるのではないか？という仮説があって、最も無難そうなピチカート・ファイブの名前と、ジャンルとしては渋谷系を参照ポイントとして指定したわけです。そこに相性の良さそうな新しめのジャンルを混ぜれば、なんとかなるのではないか、と。</p>
+<p>ところで「フィーチャーベース」ってなんだ。「フューチャーベース」でしょ。</p>
+</div></section>
+<section><h2>Astra を混ぜる意義？</h2>
+<div class="body"><p>ここまで、基本的な作曲・編曲は Opus に行わせて、ミックスの調整は聴覚を持つ Astra に行わせる、という分担を行なってきました。</p>
+<p>しかしログを分析してみると（GitHub の文書に詳細があります）、実は Astra は聴覚評価を行なっていないことがわかりました。</p>
+<p>たとえ聴覚評価がなかったとしても、複数の異なるエージェントがレビューを行うことで品質向上の効果は得られていると思われます。しかしコスパを考えると微妙なところ。次回は Opus 単独でのブラッシュアップと比較して、どの程度の差が得られるか検証してみたいところです。</p>
+</div></section>
+<section><h2>Max エフォート映像</h2>
+<div class="body"><p>映像については Opus 5.6 の max エフォートでのワンプロンプト生成を使用。今までは xhigh を主に使っていたので max の使用には少しためらいがありました。しかし巷の作例では max を使用しているケースが増えています。この類のタスクなら無尽蔵に時間を費やすこともないだろうと考え、思い切ってやってみました。</p>
+<p>出来はかなり良いものでしたが、腕を気軽にビヨビヨと伸ばしがちなのがちょっと気持ち悪いなと感じました。マンガ的な表現としてこれぐらいは許容されると考えているのかもしれないけれど、止め絵で見るとヤバい瞬間が散見されます。動きが生き生きとしているので、動いている間は許される、といった感じ。</p>
+<p>プロンプトの中ではドット絵表現を使用するように指示したのですが、出力は「ドット絵風のベクトルアート」になってしまいました。しかしそのおかげで動きが豊かになったので、結果的には正解だったと思います。</p>
+<p>Opus で本当にピクセルアートだけで MV を作るのは可能なのかどうか確かめたいという思いもあります。この辺りはまた次の実験で試すようにしよう。</p>
+</div></section>
+<section><h2>その他・雑感</h2>
+<div class="body"><p>なんでこんなに可愛い曲と映像になってしまったのか、よくよく考えると意味不明かも。「渋谷系サウンドの可愛さ」という指定だけで、すべてが可愛く染まってしまったのか？</p>
+<p>歌詞のテーマとしては AI 技術への葛藤と楽観があるのですが、それを描くにあたっては不安や疑問の匂いみたいな要素も少しは混ぜなければいけなかったのではないか、という感想を持ちました。あまりにも楽観 100% 過ぎるなと。</p>
+<p>そういう批評性みたいなものは、ちゃんと初期のプロンプトの時点でしっかり設計しておかないといけないと思いました。これも実験から得られた教訓としておこう。</p>
+</div></section>
+  </article>
+<article id="d2026-12-29">
     <a class="date" href="2026-12-27.html#d2026-12-29"><time datetime="2026-12-29">12.29 <span>Tue</span></time></a>
     <section><h2>音名象徴</h2>
 <div class="body"><blockquote>
@@ -231,32 +267,6 @@
 <p>ここでの日々の記録は、この Memo リポジトリを次の段階に進化させたものでもあります。手動で知識の更新と体系化を行うのではなく、とにかく日々の情報の集積だけを行っておき、参照の際にはこれを RAG 的に利用すれば良いのではないか、ということです。</p>
 <p>内容の精度は高めずに、とにかく低コストに書き殴っていくスタイルにしようと思います。どうせ読む人なんていないのだし（想定する読者は未来の自分と AI です）、正しい情報なんて今どきいくらでも他から得ることができます。ここに記されるのは、肉体を持った人間がその時々でどのように世界を見て、どのように考え、どのように間違えていったのか、という有機的なノイズを持った良質なデータです。</p>
 <p>そういう感じで始めました。</p>
-</div></section>
-  </article>
-<article id="d2026-12-23">
-    <a class="date" href="2026-12-20.html#d2026-12-23"><time datetime="2026-12-23">12.23 <span>Wed</span></time></a>
-    <section><h2>Neural Engine の不思議な現象</h2>
-<div class="body"><p><a href="https://github.com/keijiro/unity-rvm-coreml">keijiro/unity-rvm-coreml | GitHub</a></p>
-<p><a href="https://github.com/keijiro/unity-movenet-coreml">keijiro/unity-movenet-coreml | GitHub</a></p>
-<p>RVM や MoveNet の iOS 対応とベンチマーク計測を行なった。A17 Pro iPhone よりも A16 iPad の方が一部パフォーマンスが高い（ANE を使用時の結果）という現象が起きている。A17 Pro の方が ANE の性能は随分高いはずなので、不可解な結果。</p>
-<p>Opus 5.5 の調査では原因は確定できず、電力設計の違いではないか、という答え。それもあるかもしれないが、それでは説明し切れない。</p>
-</div></section>
-<section><h2>Hue スマートライト</h2>
-<div class="body"><p><a href="https://github.com/keijiro/hue-control">keijiro/hue-control | GitHub</a></p>
-<p>部屋の Hue のライトを自作の TUI ツールで操作していたが、あまり使い勝手が良くない。</p>
-<p>iPad で操作することにしようと思って、このツールを Swift に移植し始めたものの、それだったら公式 Hue アプリを使えばいいじゃん……ということで、結局公式アプリに戻ってきてしまった。</p>
-<p>独自アプリとのペアリングを行うのに、一旦公式アプリを使ってリセット操作を行わないといけない、というのがネックなんですよね。</p>
-<p>どう足掻いても使いにくさが付きまとう。もっと簡単かつ自由にカスタマイズできる照明システムが欲しい。</p>
-</div></section>
-<section><h2>読んだ</h2>
-<div class="body"><blockquote>
-<p><a href="https://www.youtube.com/watch?v=zySCSXhjSiQ">SpaceX Starship 16: Watch the launch &amp; double catch | YouTube</a></p>
-</blockquote>
-<p>素晴らしい。最終的に人員の帰還もこれでやる構想なんだそうで、そこまで辿り着いたらすごいな。</p>
-<blockquote>
-<p><a href="https://www.youtube.com/watch?v=v_T2w1939q4">I put a REAL AI model onto the FM-1 - New FM1 Firmware - FMAI | YouTube</a></p>
-</blockquote>
-<p>M-VAVE FM-1 で AI を動かす。たとえ小規模なニューラルネットでも、あの制約の厳しい環境に乗せたのは面白い。</p>
 </div></section>
   </article></main>
 </html>
